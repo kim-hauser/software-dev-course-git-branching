@@ -1,5 +1,5 @@
 // Comment for initial commit: Kim Hauser - 26 Nov. 2025
-// This application prints "Hello, World!" and the numbers 0 to 9.
+// This application prints "Hello, World!" and the numbers 0 to 9, along with their squares.
 
 console.log("Hello world!");
 
